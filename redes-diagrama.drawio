@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Página-1" id="ws6Vbt7ZEAE3G3WpvI8S">
-    <mxGraphModel dx="2088" dy="1770" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="3000" dy="2311" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="3TbOTUW3detVZJ5WwhFi-249" parent="0" value="Camada sem nome" />
@@ -519,7 +519,7 @@
         <mxCell id="3TbOTUW3detVZJ5WwhFi-143" parent="Ldrpp-9ChgghJ9v5rj09-41" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.modems_and_phones.ip_phone;labelPerimeter=1;fontSize=12;" value="&lt;font color=&quot;#1b1f24&quot;&gt;&lt;span style=&quot;text-wrap-mode: wrap;&quot;&gt;TEL7-1&lt;/span&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="54" x="-397.89" y="1194" as="geometry" />
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-144" parent="Ldrpp-9ChgghJ9v5rj09-41" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.layer_2_remote_switch;labelPerimeter=1;" value="SW-ANF01" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-144" parent="Ldrpp-9ChgghJ9v5rj09-41" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.layer_2_remote_switch;labelPerimeter=1;" value="SW7" vertex="1">
           <mxGeometry height="50" width="101" x="222.11000000000013" y="1214" as="geometry" />
         </mxCell>
         <mxCell id="3TbOTUW3detVZJ5WwhFi-145" edge="1" parent="Ldrpp-9ChgghJ9v5rj09-41" source="3TbOTUW3detVZJ5WwhFi-143" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;" target="3TbOTUW3detVZJ5WwhFi-144">
@@ -616,7 +616,7 @@
         <mxCell id="3TbOTUW3detVZJ5WwhFi-186" edge="1" parent="Ldrpp-9ChgghJ9v5rj09-41" source="3TbOTUW3detVZJ5WwhFi-172" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="3TbOTUW3detVZJ5WwhFi-144">
           <mxGeometry relative="1" x="-0.011" as="geometry" />
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-172" parent="Ldrpp-9ChgghJ9v5rj09-41" style="image;html=1;image=img/lib/clip_art/networking/Wireless_Router_128x128.png;labelPerimeter=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;ACESS POINT&lt;/font&gt;" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-172" parent="Ldrpp-9ChgghJ9v5rj09-41" style="image;html=1;image=img/lib/clip_art/networking/Wireless_Router_128x128.png;labelPerimeter=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;AP7-1&lt;/font&gt;" vertex="1">
           <mxGeometry height="54" width="54" x="10" y="1192" as="geometry" />
         </mxCell>
         <mxCell id="3TbOTUW3detVZJ5WwhFi-185" edge="1" parent="Ldrpp-9ChgghJ9v5rj09-41" source="3TbOTUW3detVZJ5WwhFi-173" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;" target="3TbOTUW3detVZJ5WwhFi-132">
@@ -933,7 +933,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-292" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-292" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.routers.router;labelPerimeter=1;" value="ROUTER111" vertex="1">
           <mxGeometry height="61.83" width="91" x="1197" y="668" as="geometry" />
         </mxCell>
         <mxCell id="3TbOTUW3detVZJ5WwhFi-295" edge="1" parent="1" source="3TbOTUW3detVZJ5WwhFi-308" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;" target="3TbOTUW3detVZJ5WwhFi-239">
