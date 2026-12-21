@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Página-1" id="ws6Vbt7ZEAE3G3WpvI8S">
-    <mxGraphModel dx="2151" dy="1833" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2353" dy="1947" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="3TbOTUW3detVZJ5WwhFi-249" parent="0" value="Camada sem nome" />
@@ -16,7 +16,7 @@
         <mxCell id="3TbOTUW3detVZJ5WwhFi-253" parent="3TbOTUW3detVZJ5WwhFi-249" style="text;html=1;whiteSpace=wrap;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="SALA DE MONITORIZAÇÃO" vertex="1">
           <mxGeometry height="30" width="300" x="3510" y="179" as="geometry" />
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-261" parent="3TbOTUW3detVZJ5WwhFi-249" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.layer_2_remote_switch;labelPerimeter=1;fontSize=16;" value="SW-ANF01" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-261" parent="3TbOTUW3detVZJ5WwhFi-249" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.layer_2_remote_switch;labelPerimeter=1;fontSize=16;" value="SW-T0" vertex="1">
           <mxGeometry height="50" width="101" x="4080" y="381" as="geometry" />
         </mxCell>
         <mxCell id="3TbOTUW3detVZJ5WwhFi-264" edge="1" parent="3TbOTUW3detVZJ5WwhFi-249" source="3TbOTUW3detVZJ5WwhFi-270" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;startArrow=none;startFill=0;" target="3TbOTUW3detVZJ5WwhFi-261">
@@ -55,7 +55,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-268" parent="3TbOTUW3detVZJ5WwhFi-249" style="points=[[0.015,0.015,0],[0.5,0,0],[0.985,0.015,0],[1,0.22,0],[0.985,0.43,0],[0.73,0.85,0],[0.5,1,0],[0.285,0.85,0],[0.015,0.43,0],[0,0.22,0]];verticalLabelPosition=bottom;sketch=0;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.surveillance_camera2;fillColorStyls=fillColor2;fillColor2=#00bceb;fillColor=#fafafa;strokeColor=#005073;labelPerimeter=1;fontSize=16;" value="CAM-ANF01" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-268" parent="3TbOTUW3detVZJ5WwhFi-249" style="points=[[0.015,0.015,0],[0.5,0,0],[0.985,0.015,0],[1,0.22,0],[0.985,0.43,0],[0.73,0.85,0],[0.5,1,0],[0.285,0.85,0],[0.015,0.43,0],[0,0.22,0]];verticalLabelPosition=bottom;sketch=0;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.surveillance_camera2;fillColorStyls=fillColor2;fillColor2=#00bceb;fillColor=#fafafa;strokeColor=#005073;labelPerimeter=1;fontSize=16;" value="CAM-T1" vertex="1">
           <mxGeometry height="30" width="38.4" x="4290" y="329" as="geometry" />
         </mxCell>
         <mxCell id="3TbOTUW3detVZJ5WwhFi-269" parent="3TbOTUW3detVZJ5WwhFi-249" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.computers_and_peripherals.laptop;labelPerimeter=1;fontSize=16;" value="PC-ANF-01" vertex="1">
@@ -79,7 +79,7 @@
         <mxCell id="3TbOTUW3detVZJ5WwhFi-275" parent="3TbOTUW3detVZJ5WwhFi-249" style="text;html=1;whiteSpace=wrap;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontStyle=1" value="SALA DE REPARAÇÃO" vertex="1">
           <mxGeometry height="30" width="300" x="3510" y="678" as="geometry" />
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-276" parent="3TbOTUW3detVZJ5WwhFi-249" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.layer_2_remote_switch;labelPerimeter=1;fontSize=16;" value="SW-ANF01" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-276" parent="3TbOTUW3detVZJ5WwhFi-249" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.layer_2_remote_switch;labelPerimeter=1;fontSize=16;" value="SW-T1" vertex="1">
           <mxGeometry height="50" width="101" x="4080" y="880" as="geometry" />
         </mxCell>
         <mxCell id="3TbOTUW3detVZJ5WwhFi-277" edge="1" parent="3TbOTUW3detVZJ5WwhFi-249" source="3TbOTUW3detVZJ5WwhFi-283" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;startArrow=none;startFill=0;" target="3TbOTUW3detVZJ5WwhFi-276">
@@ -118,22 +118,22 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-281" parent="3TbOTUW3detVZJ5WwhFi-249" style="points=[[0.015,0.015,0],[0.5,0,0],[0.985,0.015,0],[1,0.22,0],[0.985,0.43,0],[0.73,0.85,0],[0.5,1,0],[0.285,0.85,0],[0.015,0.43,0],[0,0.22,0]];verticalLabelPosition=bottom;sketch=0;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.surveillance_camera2;fillColorStyls=fillColor2;fillColor2=#00bceb;fillColor=#fafafa;strokeColor=#005073;labelPerimeter=1;fontSize=16;" value="CAM-ANF01" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-281" parent="3TbOTUW3detVZJ5WwhFi-249" style="points=[[0.015,0.015,0],[0.5,0,0],[0.985,0.015,0],[1,0.22,0],[0.985,0.43,0],[0.73,0.85,0],[0.5,1,0],[0.285,0.85,0],[0.015,0.43,0],[0,0.22,0]];verticalLabelPosition=bottom;sketch=0;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.surveillance_camera2;fillColorStyls=fillColor2;fillColor2=#00bceb;fillColor=#fafafa;strokeColor=#005073;labelPerimeter=1;fontSize=16;" value="CAM-T2" vertex="1">
           <mxGeometry height="30" width="38.4" x="4290" y="828" as="geometry" />
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-282" parent="3TbOTUW3detVZJ5WwhFi-249" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.computers_and_peripherals.laptop;labelPerimeter=1;fontSize=16;" value="PC-ANF-01" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-282" parent="3TbOTUW3detVZJ5WwhFi-249" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.computers_and_peripherals.laptop;labelPerimeter=1;fontSize=16;" value="PC-T0" vertex="1">
           <mxGeometry height="50" width="73.77" x="3555" y="778" as="geometry" />
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-283" parent="3TbOTUW3detVZJ5WwhFi-249" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.computers_and_peripherals.laptop;labelPerimeter=1;fontSize=16;" value="PC-ANF-01" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-283" parent="3TbOTUW3detVZJ5WwhFi-249" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.computers_and_peripherals.laptop;labelPerimeter=1;fontSize=16;" value="PC-T1" vertex="1">
           <mxGeometry height="50" width="73.77" x="3700" y="778" as="geometry" />
         </mxCell>
         <mxCell id="3TbOTUW3detVZJ5WwhFi-284" edge="1" parent="3TbOTUW3detVZJ5WwhFi-249" source="3TbOTUW3detVZJ5WwhFi-285" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;" target="3TbOTUW3detVZJ5WwhFi-276">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-285" parent="3TbOTUW3detVZJ5WwhFi-249" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.modems_and_phones.ip_phone;labelPerimeter=1;fontSize=16;" value="&lt;font color=&quot;#1b1f24&quot;&gt;&lt;span style=&quot;text-wrap-mode: wrap;&quot;&gt;VOIP-01&lt;/span&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-285" parent="3TbOTUW3detVZJ5WwhFi-249" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.modems_and_phones.ip_phone;labelPerimeter=1;fontSize=16;" value="&lt;font color=&quot;#1b1f24&quot;&gt;&lt;span style=&quot;text-wrap-mode: wrap;&quot;&gt;TEL-T0&lt;/span&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="44.44" width="80" x="3860" y="790" as="geometry" />
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-286" parent="3TbOTUW3detVZJ5WwhFi-249" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.computers_and_peripherals.printer;labelPerimeter=1;fontSize=16;" value="IMP-INFO-01" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-286" parent="3TbOTUW3detVZJ5WwhFi-249" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.computers_and_peripherals.printer;labelPerimeter=1;fontSize=16;" value="IMP-T0" vertex="1">
           <mxGeometry height="34" width="91" x="3840" y="988" as="geometry" />
         </mxCell>
         <mxCell id="_pkY33LCS5ixT713pPZD-2" parent="3TbOTUW3detVZJ5WwhFi-249" style="image;html=1;image=img/lib/clip_art/computers/Server_Rack_128x128.png;labelPerimeter=1;fontSize=16;" value="SERVIDOR DHCP / DNS / AD/DC" vertex="1">
@@ -835,7 +835,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-246" parent="Ldrpp-9ChgghJ9v5rj09-41" style="points=[[0.015,0.015,0],[0.5,0,0],[0.985,0.015,0],[1,0.22,0],[0.985,0.43,0],[0.73,0.85,0],[0.5,1,0],[0.285,0.85,0],[0.015,0.43,0],[0,0.22,0]];verticalLabelPosition=bottom;sketch=0;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.surveillance_camera2;fillColorStyls=fillColor2;fillColor2=#00bceb;fillColor=#fafafa;strokeColor=#005073;labelPerimeter=1;fontSize=16;" value="CAM-ANF01" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-246" parent="Ldrpp-9ChgghJ9v5rj09-41" style="points=[[0.015,0.015,0],[0.5,0,0],[0.985,0.015,0],[1,0.22,0],[0.985,0.43,0],[0.73,0.85,0],[0.5,1,0],[0.285,0.85,0],[0.015,0.43,0],[0,0.22,0]];verticalLabelPosition=bottom;sketch=0;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.surveillance_camera2;fillColorStyls=fillColor2;fillColor2=#00bceb;fillColor=#fafafa;strokeColor=#005073;labelPerimeter=1;fontSize=16;" value="CAM-T0" vertex="1">
           <mxGeometry height="30" width="38.4" x="4120" y="-392" as="geometry" />
         </mxCell>
         <mxCell id="Ldrpp-9ChgghJ9v5rj09-22" parent="0" value="ANFITEATRO" />
@@ -967,7 +967,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-299" parent="1" style="image;html=1;image=img/lib/clip_art/networking/Wireless_Router_128x128.png;labelPerimeter=1;fontSize=16;" value="&lt;font&gt;ACESS POINT&lt;/font&gt;" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-299" parent="1" style="image;html=1;image=img/lib/clip_art/networking/Wireless_Router_128x128.png;labelPerimeter=1;fontSize=16;" value="&lt;font&gt;AP-T1&lt;/font&gt;" vertex="1">
           <mxGeometry height="100" width="100" x="4610" y="338" as="geometry" />
         </mxCell>
         <mxCell id="3TbOTUW3detVZJ5WwhFi-301" edge="1" parent="1" source="3TbOTUW3detVZJ5WwhFi-302" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=16;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;" target="3TbOTUW3detVZJ5WwhFi-276">
@@ -979,7 +979,7 @@
             <mxPoint x="4181" y="908" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-302" parent="1" style="image;html=1;image=img/lib/clip_art/networking/Wireless_Router_128x128.png;labelPerimeter=1;fontSize=16;" value="&lt;font&gt;ACESS POINT&lt;/font&gt;" vertex="1">
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-302" parent="1" style="image;html=1;image=img/lib/clip_art/networking/Wireless_Router_128x128.png;labelPerimeter=1;fontSize=16;" value="&lt;font&gt;AP-T0&lt;/font&gt;" vertex="1">
           <mxGeometry height="100" width="100" x="4610" y="808" as="geometry" />
         </mxCell>
         <mxCell id="3TbOTUW3detVZJ5WwhFi-303" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font&gt;EDIFICIO SEDE&lt;/font&gt;" vertex="1">
