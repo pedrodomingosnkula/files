@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Página-1" id="ws6Vbt7ZEAE3G3WpvI8S">
-    <mxGraphModel dx="3000" dy="2311" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4450" dy="3128" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="3TbOTUW3detVZJ5WwhFi-249" parent="0" value="Camada sem nome" />
@@ -135,6 +135,9 @@
         </mxCell>
         <mxCell id="3TbOTUW3detVZJ5WwhFi-286" parent="3TbOTUW3detVZJ5WwhFi-249" style="sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeColor=#ffffff;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.computers_and_peripherals.printer;labelPerimeter=1;" value="IMP-INFO-01" vertex="1">
           <mxGeometry height="34" width="91" x="3840" y="988" as="geometry" />
+        </mxCell>
+        <mxCell id="_pkY33LCS5ixT713pPZD-2" parent="3TbOTUW3detVZJ5WwhFi-249" style="image;html=1;image=img/lib/clip_art/computers/Server_Rack_128x128.png;labelPerimeter=1;" value="SERVIDOR DHCP / DNS / AD/DC" vertex="1">
+          <mxGeometry height="80" width="80" x="340" y="520" as="geometry" />
         </mxCell>
         <mxCell id="Ldrpp-9ChgghJ9v5rj09-41" parent="0" value="FUNDOA" />
         <mxCell id="Ldrpp-9ChgghJ9v5rj09-42" parent="Ldrpp-9ChgghJ9v5rj09-41" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#d79b00;strokeWidth=1;fontSize=13;fillColor=#ffe6cc;" value="" vertex="1">
@@ -787,11 +790,11 @@
             <mxPoint x="-225" y="-374" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-232" parent="Ldrpp-9ChgghJ9v5rj09-41" style="image;html=1;image=img/lib/clip_art/computers/Server_Rack_128x128.png;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="80" width="80" x="3550" y="-362" as="geometry" />
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-232" parent="Ldrpp-9ChgghJ9v5rj09-41" style="image;html=1;image=img/lib/clip_art/computers/Server_Rack_128x128.png;labelPerimeter=1;" value="DHCP, DNS, AD/DC" vertex="1">
+          <mxGeometry height="80" width="80" x="3550" y="-390" as="geometry" />
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-233" parent="Ldrpp-9ChgghJ9v5rj09-41" style="image;html=1;image=img/lib/clip_art/computers/Server_Rack_128x128.png;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="80" width="80" x="3700" y="-362" as="geometry" />
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-233" parent="Ldrpp-9ChgghJ9v5rj09-41" style="image;html=1;image=img/lib/clip_art/computers/Server_Rack_128x128.png;labelPerimeter=1;" value="BASE DE DADOS" vertex="1">
+          <mxGeometry height="80" width="80" x="3700" y="-390" as="geometry" />
         </mxCell>
         <mxCell id="3TbOTUW3detVZJ5WwhFi-240" edge="1" parent="Ldrpp-9ChgghJ9v5rj09-41" source="3TbOTUW3detVZJ5WwhFi-234" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;" target="3TbOTUW3detVZJ5WwhFi-239">
           <mxGeometry relative="1" x="0.1222" as="geometry">
@@ -801,8 +804,8 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="3TbOTUW3detVZJ5WwhFi-234" parent="Ldrpp-9ChgghJ9v5rj09-41" style="image;html=1;image=img/lib/clip_art/computers/Server_Rack_128x128.png;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="80" width="80" x="3860" y="-362" as="geometry" />
+        <mxCell id="3TbOTUW3detVZJ5WwhFi-234" parent="Ldrpp-9ChgghJ9v5rj09-41" style="image;html=1;image=img/lib/clip_art/computers/Server_Rack_128x128.png;labelPerimeter=1;" value="APLICAÇÃO" vertex="1">
+          <mxGeometry height="80" width="80" x="3860" y="-380" as="geometry" />
         </mxCell>
         <mxCell id="3TbOTUW3detVZJ5WwhFi-239" parent="Ldrpp-9ChgghJ9v5rj09-41" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.switches.layer_3_switch;labelPerimeter=1;" value="SW-ANF01" vertex="1">
           <mxGeometry height="82" width="101" x="4080" y="-302" as="geometry" />
@@ -1006,6 +1009,16 @@
         </mxCell>
         <mxCell id="3TbOTUW3detVZJ5WwhFi-308" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.security.firewall;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="67" width="28.999999999999996" x="3611" y="-130" as="geometry" />
+        </mxCell>
+        <mxCell id="_pkY33LCS5ixT713pPZD-4" edge="1" parent="1" source="_pkY33LCS5ixT713pPZD-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;" target="3TbOTUW3detVZJ5WwhFi-217">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="673" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_pkY33LCS5ixT713pPZD-3" parent="1" style="image;html=1;image=img/lib/clip_art/computers/Server_Rack_128x128.png;labelPerimeter=1;" value="S. IMPRESSÃO" vertex="1">
+          <mxGeometry height="80" width="80" x="300" y="480" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
